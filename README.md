@@ -1,6 +1,8 @@
 # NEVIE-GLOBAL™ API
 
 FastAPI-based AI summarization and recommendation service integrated with Groq AI and n8n workflows.
+<img width="1536" height="898" alt="image" src="https://github.com/user-attachments/assets/0518b5f4-e6bf-4258-a523-c405689b4e15" />
+<img width="1774" height="741" alt="image" src="https://github.com/user-attachments/assets/0ef3e110-e731-4aa7-9412-5bf5385de59d" />
 
 ##  Quick Start
 
@@ -151,3 +153,4 @@ curl -X POST "https://ffbfe48a1619.ngrok-free.app/nevie/test" \
   -H "Content-Type: application/json" \
   -d '{"message":"Hello world"}'
 ```
+
